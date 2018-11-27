@@ -1,8 +1,9 @@
- > **Highly Deprecated Method, this method is both Unreliable and Not well supported/documented!**
+##### Updated: Nov 27, 2018 (Better Documentation for users who prefer old build)
+> **Highly Deprecated Method, this method is both Unreliable and Not well supported/documented!**
  
-> Support ends **Oct 31, 2018** Documentation End: **Jan 1, 2019**
+> Support ends **Oct 31, 2018** Documentation End: **N/A**
 
-What's localhost, and how do I do it? Oct 31, 2018! 
+What's localhost, and how do I do it? 
 
 * NodeJS
 * GIT-BASH
