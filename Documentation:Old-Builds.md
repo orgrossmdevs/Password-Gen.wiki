@@ -5,7 +5,8 @@
 
 Download Links
 * [Deprecreated Build](https://github.com/orgrossmdevs/Password-Gen/releases/tag/0.1)
-
+* [GitSCM](https://git-scm.com/downloads)
+* [NodeJS](https://nodejs.org/en/download/)
 
 What's localhost, and how do I do it? 
 
@@ -31,3 +32,5 @@ Ex.  `win.loadURL('http://localhost:8080/')` or  `win.loadFILE('c:\users\example
 
 Too load a URL use ``win.loadURL`` 
 Too load a FILE use ``win.loadFILE``
+
+Ultimately, you may use a URL I made to get the old build w/ security updates! ``https://rossm.pw/api/old/``
