@@ -3,6 +3,10 @@
  
 > Support ends **Oct 31, 2018** Documentation End: **N/A**
 
+Download Links
+* [Deprecreated Build](https://github.com/orgrossmdevs/Password-Gen/releases/tag/0.1)
+
+
 What's localhost, and how do I do it? 
 
 * NodeJS
@@ -13,14 +17,13 @@ What's localhost, and how do I do it?
 Localhost is the method of setting a Local Host server up on your L.A.N (Local Access Network). Where the device (Preferably, your PC) accesses http://localhost and other devices access http://ipv4here
 
 
-##### THAT'S AMAZING! how can it be done?
-
+##### How to configure IIS/XAMPP 
 * [XAMPP (Beginners)](https://www.apachefriends.org/index.html)
 * IIS 7+ (Experienced/Advanced) 
 
 
 
-#### READ-PLEASE
+#### How to configure my build
 
 When you first download these files open ``main.js`` and go to line 15/16! Edit this ``   win.loadURL('http://localhost:8080/')`` and change ```('')``` to your URL/File location!
 
