@@ -3,10 +3,10 @@
  
 > This build is highly outdated, we suggest you move to a newer build.
 
-| Benefits of using newer builds|
-| ------------- |
-| Higher Maintainability!      | 
-| Frequent Security Patches    | 
+| Benefits of using newer builds   |
+| ---------------------------------|
+| Higher Maintainability!          | 
+| Frequent Security Patches        | 
 | Themes that support the Holidays!| 
 
 
