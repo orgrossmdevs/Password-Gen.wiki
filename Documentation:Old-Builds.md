@@ -33,4 +33,4 @@ Ex.  `win.loadURL('http://localhost:8080/')` or  `win.loadFILE('c:\users\example
 Too load a URL use ``win.loadURL`` 
 Too load a FILE use ``win.loadFILE``
 
-Ultimately, you may use a URL I made to get the old build w/ security updates! ``https://rossm.pw/api/old/``
+Ultimately, you may use a URL I made to get the old build w/ security updates! ``https://rossm.pw/api/old/?method-get?client-electron``
