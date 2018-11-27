@@ -18,13 +18,13 @@ What's localhost, and how do I do it?
 Localhost is the method of setting a Local Host server up on your L.A.N (Local Access Network). Where the device (Preferably, your PC) accesses http://localhost and other devices access http://ipv4here
 
 
-##### How to configure IIS/XAMPP 
+##### Free Methods of (LocalHost)
 * [XAMPP (Beginners)](https://www.apachefriends.org/index.html)
 * IIS 7+ (Experienced/Advanced) 
 
 
 
-#### How to configure my build
+#### How to configure Your build
 
 When you first download these files open ``main.js`` and go to line 15/16! Edit this ``   win.loadURL('http://localhost:8080/')`` and change ```('')``` to your URL/File location!
 
