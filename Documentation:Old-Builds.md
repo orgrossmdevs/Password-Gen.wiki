@@ -1,7 +1,14 @@
 ##### Updated: Nov 27, 2018 (Better Documentation for users who prefer old build)
 > **Highly Deprecated Method, this method is both Unreliable and Not well supported/documented!**
  
-> Support ends **Oct 31, 2018** Documentation End: **N/A**
+> This build is highly outdated, we suggest you move to a newer build.
+
+| Benefits of using newer builds|
+| ------------- |
+| Higher Maintainability!      | 
+| Frequent Security Patches    | 
+| Themes that support the Holidays!| 
+
 
 Download Links
 * [Deprecreated Build](https://github.com/orgrossmdevs/Password-Gen/releases/tag/0.1)
